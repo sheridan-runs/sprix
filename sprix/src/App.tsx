@@ -175,12 +175,12 @@ function App() {
             {isStriders ? (
               <>
                 The official Pace Calculator for the <strong className="text-slate-200 font-semibold">Manawatū Striders</strong>. 
-                Calculate negative splits, visualize your strategy, and print a waterproof wristband for race day.
+                Work out your splits, see how a negative split plays out and print a pace band to wear on race day.
               </>
             ) : (
               <>
                 The free <strong className="text-slate-200 font-semibold">Marathon Pace Calculator</strong> and <strong className="text-slate-200 font-semibold">Race Band Generator</strong>. 
-                Calculate negative splits, visualize your strategy, and print a waterproof wristband for race day.
+                Work out your splits, see how a negative split plays out and print a pace band to wear on race day.
               </>
             )}
           </p>
@@ -387,7 +387,7 @@ function App() {
       </main>
 
       {/* SEO & FAQ SECTION */}
-      <section className="max-w-2xl mx-auto px-3 sm:px-6 py-8 space-y-6">
+      <section className="max-w-2xl mx-auto w-full px-3 sm:px-6 py-8 space-y-6">
         <div className="text-center space-y-2 mb-8">
           <h2 className="text-xl md:text-2xl font-black text-slate-200">Marathon Strategy 101</h2>
           <p className="text-slate-400 text-sm">Don't just run. Race smart.</p>
@@ -401,7 +401,7 @@ function App() {
               <span className="transform group-open:rotate-180 transition-transform text-slate-500">▼</span>
             </summary>
             <div className="px-4 pb-4 text-slate-400 leading-relaxed text-sm border-t border-slate-700/50 pt-3 mt-1">
-              For 99% of runners, the best strategy is <strong>Even Splits</strong> (running the same pace for the entire race) or <strong>Negative Splits</strong> (running the second half slightly faster). This conserves glycogen stores for the final 10km. Most Personal Bests (PBs) are set using even pacing.
+              For most runners, the best strategy is <strong>Even Splits</strong> (running the same pace for the entire race) or <strong>Negative Splits</strong> (running the second half slightly faster). This conserves glycogen stores for the final 10km. Most Personal Bests (PBs) are set using even pacing.
             </div>
           </details>
 
@@ -457,7 +457,7 @@ function App() {
       </section>
 
       {/* --- RACE DIRECTORS CTA --- */}
-      <section className="max-w-2xl mx-auto px-3 sm:px-6 pb-12">
+      <section className="max-w-2xl mx-auto w-full px-3 sm:px-6 pb-12">
         <div className="bg-gradient-to-r from-slate-800 to-slate-900 border border-slate-700 rounded-2xl p-6 md:p-8 text-center space-y-4 shadow-xl relative overflow-hidden">
           {/* Subtle background decoration */}
           <div className="absolute -top-6 -right-6 opacity-5 transform rotate-12 pointer-events-none">
@@ -466,7 +466,8 @@ function App() {
           
           <h2 className="text-xl md:text-2xl font-black text-white relative z-10">Want Sprix for your event?</h2>
           <p className="text-slate-400 text-sm md:text-base max-w-md mx-auto relative z-10">
-            Get a custom-branded pace calculator and printable wristbands for your next race. We do the heavy lifting, your runners get the PBs.
+            I can set up a pace calculator and printable bands with your event's branding, like the one for the{' '}
+            <a href="/?event=striders" className="text-slate-200 underline underline-offset-4 decoration-slate-500 hover:text-white">Manawatū Striders</a>. Your runners turn up with a plan.
           </p>
           <div className="pt-2 relative z-10">
             <a 
@@ -475,7 +476,7 @@ function App() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-white text-slate-900 px-6 py-3 rounded-full font-bold text-sm hover:bg-slate-200 transition-colors shadow-lg"
             >
-              Partner With Us
+              Get in touch
             </a>
           </div>
         </div>
@@ -501,12 +502,12 @@ function App() {
             rel="noopener noreferrer"
             className="text-[10px] text-slate-400 hover:text-white transition-colors lowercase underline underline-offset-4 decoration-slate-700 hover:decoration-white"
           >
-            got feedback or found a bug? let us know ↗
+            got feedback or found a bug? let me know ↗
           </a>
         </div>
 
         <div className="text-[10px] text-slate-700 pt-2">
-           &copy; {new Date().getFullYear()} Sprix. Run Fast.
+           &copy; {new Date().getFullYear()} Sprix
         </div>
       </footer>
 
@@ -647,8 +648,8 @@ function App() {
               </h3>
               <p className="text-sm text-[#7f1d1d] leading-relaxed">
                 {strategy === 'negative' 
-                  ? `You are running a NEGATIVE SPLIT strategy. This means starting conservatively. It will feel 'too slow' at the start—trust the plan. Save your energy for the ${kickText} where you will overtake fading runners.`
-                  : "You are running an EVEN PACE strategy. Consistency is key. Avoid the temptation to sprint the first few kilometers. Lock into your target pace early and hold it as steady as a metronome."
+                  ? `You are running a NEGATIVE SPLIT strategy. This means starting conservatively. It will feel too slow at the start. Trust the plan. Save your energy for the ${kickText} where you will overtake fading runners.`
+                  : "You are running an EVEN PACE strategy. Consistency is key. Don't sprint the first few kilometres. Lock into your target pace early and hold it as steady as a metronome."
                 }
               </p>
             </div>
