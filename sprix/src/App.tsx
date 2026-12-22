@@ -387,7 +387,7 @@ function App() {
       </main>
 
       {/* SEO & FAQ SECTION */}
-      <section className="max-w-2xl mx-auto px-3 sm:px-6 py-8 space-y-6">
+      <section className="max-w-2xl mx-auto w-full px-3 sm:px-6 py-8 space-y-6">
         <div className="text-center space-y-2 mb-8">
           <h2 className="text-xl md:text-2xl font-black text-slate-200">Marathon Strategy 101</h2>
           <p className="text-slate-400 text-sm">Don't just run. Race smart.</p>
@@ -457,7 +457,7 @@ function App() {
       </section>
 
       {/* --- RACE DIRECTORS CTA --- */}
-      <section className="max-w-2xl mx-auto px-3 sm:px-6 pb-12">
+      <section className="max-w-2xl mx-auto w-full px-3 sm:px-6 pb-12">
         <div className="bg-gradient-to-r from-slate-800 to-slate-900 border border-slate-700 rounded-2xl p-6 md:p-8 text-center space-y-4 shadow-xl relative overflow-hidden">
           {/* Subtle background decoration */}
           <div className="absolute -top-6 -right-6 opacity-5 transform rotate-12 pointer-events-none">
@@ -466,7 +466,8 @@ function App() {
           
           <h2 className="text-xl md:text-2xl font-black text-white relative z-10">Want Sprix for your event?</h2>
           <p className="text-slate-400 text-sm md:text-base max-w-md mx-auto relative z-10">
-            I can set up a pace calculator and printable bands with your event's branding, like the one for the Manawatū Striders. Your runners turn up with a plan.
+            I can set up a pace calculator and printable bands with your event's branding, like the one for the{' '}
+            <a href="/?event=striders" className="text-slate-200 underline underline-offset-4 decoration-slate-500 hover:text-white">Manawatū Striders</a>. Your runners turn up with a plan.
           </p>
           <div className="pt-2 relative z-10">
             <a 
